@@ -36,3 +36,4 @@
 - 2026-12-23 10:00 daily check-in
 - 2026-12-24 10:00 daily check-in
 - 2026-12-25 10:00 daily check-in
+- 2026-12-26 10:00 daily check-in
